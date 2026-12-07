@@ -1,0 +1,92 @@
+build:
+  budget-ms-per-tick: 8
+  confirm-required: true
+  seed: 0
+  save-world-on-complete: true
+  vault-chest-levels: 2
+
+# Plays on EVERY arrival in a Nether world (portal, command, teleport, respawn). No cooldown; a run in
+# progress is never started twice. Works for Java and Bedrock (Geyser) players.
+cinematic:
+  enabled: true
+  duration-ticks: 230
+  resistance: true
+  camera: true                       # gently pans the view up toward the King's eyes
+  voice-sound: "netherking:king_voice"   # sound event from the resource pack; "" = only the built-in rumble
+  voice-volume: 1.0
+  voice-start-tick: 70               # tick at which the voice (and the first line of text) starts
+
+shard:
+  cooldown-minutes: 30
+  disabled-worlds: []
+
+wrath:
+  charge-seconds: 20
+  king-distance: 38.0     # how far behind the caster the Nether God claws out of the ground
+  king-scale: 0.8         # 1.0 = about 84 blocks tall with hands raised; shrinks automatically near the build limit
+  view-radius: 192        # players within this many blocks of the god / orb / impact see the fake-block visuals
+  beam-range: 160
+  beam-thickness: 7.0
+  beam-hit-radius: 6.0
+  shake: true
+  shake-radius: 80
+  effect-radius: 50
+  damage: 20.0
+  armor-durability-percent: 40
+  allow-armor-break: false
+  effects:
+    WITHER: { seconds: 10, amplifier: 1 }
+    BLINDNESS: { seconds: 6, amplifier: 0 }
+    SLOWNESS: { seconds: 10, amplifier: 2 }
+    WEAKNESS: { seconds: 15, amplifier: 1 }
+  fire-seconds: 6
+  atmosphere-seconds: 120
+
+corruption:
+  enabled: true
+  diameter: 100
+  spread-seconds: 20
+  respect-protection: true
+  replace-natural:
+    - GRASS_BLOCK
+    - DIRT
+    - COARSE_DIRT
+    - ROOTED_DIRT
+    - PODZOL
+    - MYCELIUM
+    - DIRT_PATH
+    - SAND
+    - RED_SAND
+    - GRAVEL
+    - CLAY
+    - STONE
+    - ANDESITE
+    - DIORITE
+    - GRANITE
+    - SANDSTONE
+    - RED_SANDSTONE
+    - TERRACOTTA
+    - SNOW_BLOCK
+    - MUD
+    - MOSS_BLOCK
+    - NETHERRACK
+    - DEEPSLATE
+    - TUFF
+  protected-materials:
+    - BEDROCK
+    - BARRIER
+    - SPAWNER
+    - END_PORTAL_FRAME
+    - END_PORTAL
+    - NETHER_PORTAL
+    - REINFORCED_DEEPSLATE
+    - COMMAND_BLOCK
+    - CHAIN_COMMAND_BLOCK
+    - REPEATING_COMMAND_BLOCK
+    - STRUCTURE_BLOCK
+    - JIGSAW
+    - CHEST
+    - TRAPPED_CHEST
+    - BARREL
+    - ENDER_CHEST
+    - BEACON
